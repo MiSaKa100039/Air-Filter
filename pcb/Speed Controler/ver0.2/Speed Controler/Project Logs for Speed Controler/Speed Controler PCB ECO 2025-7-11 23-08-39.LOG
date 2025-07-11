@@ -1,0 +1,59 @@
+Change Physical Footprint: Designator=ANT1 Old Footprint=ANT-PCB-2.4G New Footprint=ANT-PCB-2.4G
+Change Physical Footprint: Designator=C1 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C2 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C3 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C4 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C5 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C6 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C7 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C8 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C9 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C10 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C11 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C12 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C13 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C14 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C15 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C16 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C17 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C18 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C19 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C20 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C21 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C22 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C23 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C24 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C25 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C26 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C27 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C28 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C29 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C30 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=C31 Old Footprint=C 0603_L New Footprint=C 0603_L
+Change Physical Footprint: Designator=H? Old Footprint=M2 Hole New Footprint=M2 Hole
+Change Physical Footprint: Designator=H? Old Footprint=M2 Hole New Footprint=M2 Hole
+Change Physical Footprint: Designator=H? Old Footprint=M2 Hole New Footprint=M2 Hole
+Change Physical Footprint: Designator=H? Old Footprint=M2 Hole New Footprint=M2 Hole
+Change Physical Footprint: Designator=J1 Old Footprint=AMASS_XT30PW-M New Footprint=AMASS_XT30PW-M
+Change Physical Footprint: Designator=JP1 Old Footprint=FPC1.0-2H-WS-14P New Footprint=FPC1.0-2H-WS-14P
+Change Physical Footprint: Designator=JP2 Old Footprint=XH2.54-WI-4P New Footprint=XH2.54-WI-4P
+Change Physical Footprint: Designator=L1 Old Footprint=NR4020 New Footprint=NR4020
+Change Physical Footprint: Designator=R1 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R2 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R3 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R4 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R5 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R6 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R7 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R8 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R9 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R10 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=R11 Old Footprint=R 0603_L New Footprint=R 0603_L
+Change Physical Footprint: Designator=U1 Old Footprint=SOT23-6L New Footprint=SOT23-6L
+Change Physical Footprint: Designator=U2 Old Footprint=QFN32 5x5_M New Footprint=QFN32 5x5_M
+Change Physical Footprint: Designator=U3 Old Footprint=SOT23-5L New Footprint=SOT23-5L
+Change Physical Footprint: Designator=U4 Old Footprint=SOT89_L New Footprint=SOT89_L
+Change Physical Footprint: Designator=U5 Old Footprint=SOT89_L New Footprint=SOT89_L
+Change Physical Footprint: Designator=U6 Old Footprint=SOP8_N New Footprint=SOP8_N
+Change Physical Footprint: Designator=U7 Old Footprint=QFN16 3X3 EP New Footprint=QFN16 3X3 EP
+Change Physical Footprint: Designator=Y1 Old Footprint=OSC 3225-4P New Footprint=OSC 3225-4P

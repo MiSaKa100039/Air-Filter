@@ -1,0 +1,24 @@
+Added Component: Designator=J1(AMASS_XT30PW-M)
+Added Component: Designator=U7(QFN16 3X3 EP)
+Add Pin To Net: Unknown Pin: Pin ANT1-1
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Added Pin To Net: NetName=+3.3V Pin=U7-1
+Added Pin To Net: NetName=GND Pin=U7-2
+Added Pin To Net: NetName=+5V Pin=U7-3
+Added Pin To Net: NetName=NetR10_2 Pin=U7-4
+Added Pin To Net: NetName=NetR11_2 Pin=U7-5
+Added Pin To Net: NetName=NetC29_1 Pin=U7-6
+Added Pin To Net: NetName=DP Pin=U7-7
+Added Pin To Net: NetName=DN Pin=U7-8
+Added Pin To Net: NetName=+5V Pin=U7-9
+Added Pin To Net: NetName=DTR Pin=U7-12
+Added Pin To Net: NetName=RTS Pin=U7-13
+Added Pin To Net: NetName=GND Pin=U7-17
+Added Member To Class: ClassName=Speed Controler Member=Component H? Hole
+Added Member To Class: ClassName=Speed Controler Member=Component H? Hole
+Added Member To Class: ClassName=Speed Controler Member=Component H? Hole
+Added Member To Class: ClassName=Speed Controler Member=Component J1 XT30
+Added Member To Class: ClassName=Speed Controler Member=Component U7 CH343P
