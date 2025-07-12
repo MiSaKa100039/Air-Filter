@@ -2722,7 +2722,7 @@
 	)
 	(symbol
 		(lib_id "PWR_symbol:GND")
-		(at 170.18 59.69 0)
+		(at 146.05 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2730,7 +2730,7 @@
 		(dnp no)
 		(uuid "a5ffb089-8763-4599-bb81-45c571f7bc1a")
 		(property "Reference" "#PWR09"
-			(at 170.18 66.04 0)
+			(at 146.05 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2739,7 +2739,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 63.754 0)
+			(at 146.05 59.944 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2751,7 +2751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 59.69 0)
+			(at 146.05 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2760,7 +2760,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 170.18 59.69 0)
+			(at 146.05 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2769,7 +2769,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 170.18 59.69 0)
+			(at 146.05 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2877,7 +2877,7 @@
 	(symbol
 		(lib_name "+3.3V_1")
 		(lib_id "PWR_symbol:+3.3V")
-		(at 175.26 57.15 0)
+		(at 146.05 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2885,7 +2885,7 @@
 		(dnp no)
 		(uuid "b5dfb072-71c9-42d2-924a-c502b79d53fd")
 		(property "Reference" "#PWR08"
-			(at 175.26 60.96 0)
+			(at 146.05 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2894,7 +2894,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 175.26 53.086 0)
+			(at 146.05 48.006 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2906,7 +2906,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 57.15 0)
+			(at 146.05 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2915,7 +2915,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 57.15 0)
+			(at 146.05 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2924,7 +2924,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 175.26 57.15 0)
+			(at 146.05 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=XTAL_P Pin=C31-2
+Removed Pin From Net: NetName=XTAL_P Pin=Y1-3
+Added Pin To Net: NetName=XTAL_N Pin=C31-2
+Added Pin To Net: NetName=XTAL_N Pin=Y1-3

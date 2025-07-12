@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=C6 Old Footprint=C 0603_L New Footprint=C 0402_L
+Change Component Footprint: Designator=C7 Old Footprint=C 0603_L New Footprint=C 0402_L
+Change Component Footprint: Designator=R5 Old Footprint=R 0603_L New Footprint=L 0402_L
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Added Member To Class: ClassName=Speed Controler Member=Component H? Hole
+Added Member To Class: ClassName=Speed Controler Member=Component H? Hole
+Added Member To Class: ClassName=Speed Controler Member=Component H? Hole

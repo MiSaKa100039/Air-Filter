@@ -1,0 +1,11 @@
+Change Component Designator: OldDesignator=H? NewDesignator=H1
+Change Component Designator: OldDesignator=H? NewDesignator=H2
+Change Component Designator: OldDesignator=H? NewDesignator=H3
+Change Component Designator: OldDesignator=H? NewDesignator=H4
+Add Pin To Net: Unknown Pin: Pin H1-
+Add Pin To Net: Unknown Pin: Pin H2-
+Add Pin To Net: Unknown Pin: Pin H3-
+Add Pin To Net: Unknown Pin: Pin H4-
+Added Member To Class: ClassName=Speed Controler Member=Component H2 Hole
+Added Member To Class: ClassName=Speed Controler Member=Component H3 Hole
+Added Member To Class: ClassName=Speed Controler Member=Component H4 Hole

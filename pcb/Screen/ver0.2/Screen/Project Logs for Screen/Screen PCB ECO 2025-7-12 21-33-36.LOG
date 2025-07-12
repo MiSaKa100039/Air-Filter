@@ -1,0 +1,9 @@
+Added Pin To Net: NetName=LCD_BL Pin=JP1-1
+Added Pin To Net: NetName=LCD_SDA Pin=JP1-2
+Added Pin To Net: NetName=LCD_SCK Pin=JP1-3
+Added Pin To Net: NetName=LCD_DC Pin=JP1-4
+Added Pin To Net: NetName=LCD_RES Pin=JP1-5
+Added Pin To Net: NetName=LCD_CS Pin=JP1-6
+Added Pin To Net: NetName=+3.3V Pin=JP1-7
+Added Pin To Net: NetName=GND Pin=JP1-8
+Added Member To Class: ClassName=Screen Member=Component R1 10R 5%
