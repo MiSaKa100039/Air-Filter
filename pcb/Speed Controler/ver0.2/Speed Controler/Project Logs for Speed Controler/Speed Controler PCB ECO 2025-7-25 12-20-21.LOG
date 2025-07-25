@@ -1,0 +1,12 @@
+Change Physical Footprint: Designator=C22 Old Footprint=R0603_L New Footprint=R0603_L
+Change Physical Footprint: Designator=JP2 Old Footprint=XH2.54-WI-4P New Footprint=XH2.54-WI-4P
+Change Physical Footprint: Designator=L1 Old Footprint=NR4020 New Footprint=NR4020
+Change Physical Footprint: Designator=R8 Old Footprint=R0603_L New Footprint=R0603_L
+Change Physical Footprint: Designator=R10 Old Footprint=R0603_L New Footprint=R0603_L
+Change Physical Footprint: Designator=U1 Old Footprint=SOT23-6L New Footprint=SOT23-6L
+Change Physical Footprint: Designator=U2 Old Footprint=QFN32 5x5_M New Footprint=QFN32 5x5_M
+Change Physical Footprint: Designator=U3 Old Footprint=SOT23-5L New Footprint=SOT23-5L
+Change Physical Footprint: Designator=U4 Old Footprint=SOT89_L New Footprint=SOT89_L
+Change Physical Footprint: Designator=U5 Old Footprint=SOT89_L New Footprint=SOT89_L
+Change Physical Footprint: Designator=U6 Old Footprint=SOP8_N New Footprint=SOP8_N
+Change Physical Footprint: Designator=U7 Old Footprint=QFN16-P50 New Footprint=QFN16-P50

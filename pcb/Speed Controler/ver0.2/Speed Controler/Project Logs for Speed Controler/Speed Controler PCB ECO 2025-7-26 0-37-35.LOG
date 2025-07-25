@@ -1,0 +1,10 @@
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Change Net Name : Old Net Name=GPIO18 New Net Name=GPIO18/USB_D-
+Change Net Name : Old Net Name=GPIO19 New Net Name=GPIO19/UBS_D+
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole

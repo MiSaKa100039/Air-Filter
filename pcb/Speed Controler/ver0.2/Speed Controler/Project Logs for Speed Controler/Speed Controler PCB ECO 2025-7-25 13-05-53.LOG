@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=U0TXD Pin=R10-1
+Removed Pin From Net: NetName=U0TXD Pin=U2-27
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Added Pin To Net: NetName=Encoder_A Pin=JP1-14
+Added Net: Name=Encoder_A
+Added Pin To Net: NetName=Encoder_B Pin=JP1-12
+Added Net: Name=Encoder_B
+Added Pin To Net: NetName=Encoder_SW Pin=JP1-13
+Added Net: Name=Encoder_SW
+Added Pin To Net: NetName=U0RXD Pin=R10-1
+Added Pin To Net: NetName=U0RXD Pin=U2-27
+Added Net: Name=U0RXD
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole

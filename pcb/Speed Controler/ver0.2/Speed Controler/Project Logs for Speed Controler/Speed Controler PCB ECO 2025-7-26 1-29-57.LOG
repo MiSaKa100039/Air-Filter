@@ -1,0 +1,18 @@
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Added Pin To Net: NetName=Encoder_A Pin=JP?-6
+Added Net: Name=Encoder_A
+Added Pin To Net: NetName=Encoder_B Pin=JP?-8
+Added Net: Name=Encoder_B
+Added Pin To Net: NetName=LCD_BL Pin=JP?-4
+Added Net: Name=LCD_BL
+Added Pin To Net: NetName=LCD_DC Pin=JP?-13
+Added Net: Name=LCD_DC
+Added Pin To Net: NetName=LCD_RES Pin=JP?-14
+Added Net: Name=LCD_RES
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole

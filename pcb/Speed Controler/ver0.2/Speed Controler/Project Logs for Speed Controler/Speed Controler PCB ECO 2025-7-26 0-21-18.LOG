@@ -1,0 +1,39 @@
+Removed Pin From Net: NetName=+3.3V Pin=U2-12
+Removed Pin From Net: NetName=PWMOUT Pin=U2-14
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Added Pin To Net: NetName=+3.3V Pin=U2-11
+Change Net Name : Old Net Name=SPIHD New Net Name=GPIO12/SPIHD
+Change Net Name : Old Net Name=SPIWP New Net Name=GPIO13/SPIWP
+Added Pin To Net: NetName=GPIO0 Pin=U2-4
+Added Net: Name=GPIO0
+Added Pin To Net: NetName=GPIO1 Pin=U2-5
+Added Net: Name=GPIO1
+Added Pin To Net: NetName=GPIO2/LED_SCK Pin=U2-6
+Added Net: Name=GPIO2/LED_SCK
+Added Pin To Net: NetName=GPIO3/LED_SDA Pin=U2-8
+Added Net: Name=GPIO3/LED_SDA
+Added Pin To Net: NetName=GPIO4 Pin=U2-9
+Added Net: Name=GPIO4
+Added Pin To Net: NetName=GPIO5 Pin=U2-10
+Added Net: Name=GPIO5
+Added Pin To Net: NetName=GPIO6 Pin=U2-12
+Added Net: Name=GPIO6
+Added Pin To Net: NetName=GPIO7/LCD_CS Pin=U2-13
+Added Net: Name=GPIO7/LCD_CS
+Added Pin To Net: NetName=GPIO8PWMOUT Pin=U2-14
+Added Net: Name=GPIO8PWMOUT
+Added Pin To Net: NetName=GPIO9/BOOT Pin=U2-15
+Added Net: Name=GPIO9/BOOT
+Added Pin To Net: NetName=GPIO10 Pin=U2-16
+Added Net: Name=GPIO10
+Added Pin To Net: NetName=GPIO18 Pin=U2-25
+Added Net: Name=GPIO18
+Added Pin To Net: NetName=GPIO19 Pin=U2-26
+Added Net: Name=GPIO19
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole

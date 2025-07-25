@@ -1,0 +1,24 @@
+Removed Pin From Net: NetName=GPIO2/LED_SCK Pin=JP1-3
+Removed Pin From Net: NetName=GPIO19/UBS_D+ Pin=JP1-4
+Removed Pin From Net: NetName=GPIO18/USB_D- Pin=JP1-5
+Removed Pin From Net: NetName=Encoder_SW Pin=JP1-6
+Removed Pin From Net: NetName=GPIO7/LCD_CS Pin=JP1-7
+Removed Member From Class: ClassName=Speed Controler Member=JP1
+Added Component: Designator=JP?(FPC1.0-WT-14P)
+Add component (AddParameter): Name = "BOM名称"; Value = "FPC连接器"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "学习资源"; Value = "www.ooocke.com"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "版权归属"; Value = "源创客"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Added Pin To Net: NetName=GPIO7/LCD_CS Pin=JP?-8
+Added Pin To Net: NetName=Encoder_SW Pin=JP?-9
+Added Pin To Net: NetName=GPIO18/USB_D- Pin=JP?-10
+Added Pin To Net: NetName=GPIO19/UBS_D+ Pin=JP?-11
+Added Pin To Net: NetName=GPIO2/LED_SCK Pin=JP?-12
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole
+Added Member To Class: ClassName=Speed Controler Member=Component JP? FPC1.0-14P

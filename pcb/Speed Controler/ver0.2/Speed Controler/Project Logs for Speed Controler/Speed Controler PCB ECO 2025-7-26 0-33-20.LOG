@@ -1,0 +1,39 @@
+Removed Pin From Net: NetName=GND Pin=C24-1
+Removed Pin From Net: NetName=+5V Pin=C24-2
+Removed Pin From Net: NetName=GND Pin=C25-1
+Removed Pin From Net: NetName=+5V Pin=C25-2
+Removed Pin From Net: NetName=GND Pin=C26-1
+Removed Pin From Net: NetName=+3.3V Pin=C26-2
+Removed Pin From Net: NetName=GND Pin=C27-1
+Removed Pin From Net: NetName=+3.3V Pin=C27-2
+Removed Pin From Net: NetName=GND Pin=C29-2
+Removed Pin From Net: NetName=U0RXD Pin=R10-1
+Removed Pin From Net: NetName=U0TXD Pin=R11-1
+Removed Pin From Net: NetName=+3.3V Pin=U5-1
+Removed Pin From Net: NetName=GND Pin=U5-2
+Removed Pin From Net: NetName=GND Pin=U5-2
+Removed Pin From Net: NetName=+5V Pin=U5-3
+Removed Pin From Net: NetName=+3.3V Pin=U7-1
+Removed Pin From Net: NetName=GND Pin=U7-2
+Removed Pin From Net: NetName=+5V Pin=U7-3
+Removed Pin From Net: NetName=DP Pin=U7-7
+Removed Pin From Net: NetName=DN Pin=U7-8
+Removed Pin From Net: NetName=+5V Pin=U7-9
+Removed Pin From Net: NetName=GND Pin=U7-17
+Removed Member From Class: ClassName=Speed Controler Member=C24
+Removed Member From Class: ClassName=Speed Controler Member=C25
+Removed Member From Class: ClassName=Speed Controler Member=C26
+Removed Member From Class: ClassName=Speed Controler Member=C27
+Removed Member From Class: ClassName=Speed Controler Member=C29
+Removed Member From Class: ClassName=Speed Controler Member=R10
+Removed Member From Class: ClassName=Speed Controler Member=R11
+Removed Member From Class: ClassName=Speed Controler Member=U5
+Removed Member From Class: ClassName=Speed Controler Member=U7
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole
