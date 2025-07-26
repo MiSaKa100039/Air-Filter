@@ -1,0 +1,24 @@
+Add Pin To Net: Unknown Pin: Pin H1-1
+Add Pin To Net: Unknown Pin: Pin H2-1
+Add Pin To Net: Unknown Pin: Pin H3-1
+Add Pin To Net: Unknown Pin: Pin H4-1
+Added Pin To Net: NetName=GPIO0/LCD_RES Pin=JP?-14
+Added Pin To Net: NetName=GPIO0/LCD_RES Pin=U2-4
+Added Net: Name=GPIO0/LCD_RES
+Added Pin To Net: NetName=GPIO1/LCD_DC Pin=JP?-13
+Added Pin To Net: NetName=GPIO1/LCD_DC Pin=U2-5
+Added Net: Name=GPIO1/LCD_DC
+Added Pin To Net: NetName=GPIO4/LCD_BL Pin=JP?-4
+Added Pin To Net: NetName=GPIO4/LCD_BL Pin=U2-9
+Added Net: Name=GPIO4/LCD_BL
+Added Pin To Net: NetName=GPIO6/Encoder_B Pin=JP?-8
+Added Pin To Net: NetName=GPIO6/Encoder_B Pin=U2-12
+Added Net: Name=GPIO6/Encoder_B
+Added Pin To Net: NetName=GPIO8/Encoder_A Pin=JP?-6
+Added Pin To Net: NetName=GPIO8/Encoder_A Pin=R?-1
+Added Pin To Net: NetName=GPIO8/Encoder_A Pin=U2-14
+Added Net: Name=GPIO8/Encoder_A
+Add Class Member: Failed to add class member : Component H1 Hole
+Add Class Member: Failed to add class member : Component H2 Hole
+Add Class Member: Failed to add class member : Component H3 Hole
+Add Class Member: Failed to add class member : Component H4 Hole

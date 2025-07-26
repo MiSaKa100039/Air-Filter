@@ -1,0 +1,40 @@
+Change Component Designator: OldDesignator=CON? NewDesignator=CON1
+Change Component Designator: OldDesignator=H? NewDesignator=H1
+Change Component Designator: OldDesignator=H? NewDesignator=H2
+Change Component Designator: OldDesignator=H? NewDesignator=H3
+Change Component Designator: OldDesignator=H? NewDesignator=H4
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=JP? NewDesignator=JP1
+Change Component Designator: OldDesignator=JP? NewDesignator=JP2
+Change Component Designator: OldDesignator=SW? NewDesignator=SW1
+Change Component Designator: OldDesignator=USB? NewDesignator=USB1
+Add Component: Footprint Not Found C 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Pin To Net: Unknown Pin: Pin C1-1
+Add Pin To Net: Unknown Pin: Pin C1-2
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Pin To Net: Unknown Pin: Pin R4-2
+Add Pin To Net: Unknown Pin: Pin R5-1
+Added Pin To Net: NetName=NetR2_1 Pin=SW1-A
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR4_1 Pin=SW1-B
+Added Net: Name=NetR4_1
+Add Class Member: Failed to add class member : Component C1 100nF 6.3V
+Added Member To Class: ClassName=Pannel Member=Component H2 Hole
+Added Member To Class: ClassName=Pannel Member=Component H3 Hole
+Added Member To Class: ClassName=Pannel Member=Component H4 Hole
+Added Member To Class: ClassName=Pannel Member=Component JP1 FPC1.0-8P
+Add Class Member: Failed to add class member : Component R1 10K 5%
+Add Class Member: Failed to add class member : Component R2 10K 5%
+Add Class Member: Failed to add class member : Component R3 10K 5%
+Add Class Member: Failed to add class member : Component R4 10K 5%
+Add Class Member: Failed to add class member : Component R5 10K 5%

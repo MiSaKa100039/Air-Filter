@@ -1,0 +1,35 @@
+Add Component: Footprint Not Found C 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Component: Footprint Not Found R 0603_L
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin J?-3
+Add Pin To Net: Unknown Pin: Pin J?-4
+Added Pin To Net: NetName=GPIO7/LCD_CS Pin=JP?-3
+Added Pin To Net: NetName=GPIO0/LCD_RES Pin=JP?-4
+Added Pin To Net: NetName=GPIO1/LCD_DC Pin=JP?-5
+Added Pin To Net: NetName=GPIO2/LED_SCK Pin=JP?-6
+Added Pin To Net: NetName=GPIO3/LED_SDA Pin=JP?-7
+Added Pin To Net: NetName=GPIO3/LED_SDA Pin=JP?-8
+Add Pin To Net: Unknown Pin: Pin R?-1
+Add Pin To Net: Unknown Pin: Pin R?-1
+Add Pin To Net: Unknown Pin: Pin R?-1
+Add Pin To Net: Unknown Pin: Pin R?-2
+Add Pin To Net: Unknown Pin: Pin R?-2
+Add Pin To Net: Unknown Pin: Pin R?-2
+Add Pin To Net: Unknown Pin: Pin R?-2
+Add Pin To Net: Unknown Pin: Pin R?-2
+Add Net: Net with name "NetR?_1" already exists
+Add Class Member: Failed to add class member : Component C? 100nF 6.3V
+Added Member To Class: ClassName=Pannel Member=Component H? Hole
+Added Member To Class: ClassName=Pannel Member=Component H? Hole
+Added Member To Class: ClassName=Pannel Member=Component H? Hole
+Added Member To Class: ClassName=Pannel Member=Component JP? FPC1.0-8P
+Add Class Member: Failed to add class member : Component R? 10K 5%
+Add Class Member: Failed to add class member : Component R? 10K 5%
+Add Class Member: Failed to add class member : Component R? 10K 5%
+Add Class Member: Failed to add class member : Component R? 10K 5%
+Add Class Member: Failed to add class member : Component R? 10K 5%

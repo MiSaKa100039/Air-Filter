@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GPIO3/LED_SDA Pin=JP1-8
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Added Pin To Net: NetName=GPIO4/LCD_BL Pin=JP1-8
