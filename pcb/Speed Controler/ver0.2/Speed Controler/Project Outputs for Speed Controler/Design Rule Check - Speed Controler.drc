@@ -1,0 +1,60 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\changeo\Documents\Prj\Air-Filter\pcb\Speed Controler\ver0.2\Speed Controler\Speed Controler.PcbDoc
+Date     : 2025/7/27
+Time     : 20:29:05
+
+WARNING: Unplated multi-layer pad(s) detected
+   Pad ANT1-1(7305mil,5425mil) on Multi-Layer on Net NetANT1_1
+
+Processing Rule : Clearance Constraint (Gap=6mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=Yes) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (InNet('No Net')) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=4mil) (Max=100mil) (Preferred=6mil) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=500mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+   Violation between Hole To Hole Clearance Constraint: (7.215mil < 10mil) Between Via (6114.543mil,4901.543mil) from Top Layer to Bottom Layer And Via (6115.543mil,4920.544mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (2.189mil < 10mil) Between Via (6119.543mil,4342.543mil) from Top Layer to Bottom Layer And Via (6119.543mil,4356.544mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (2.189mil < 10mil) Between Via (6119.543mil,4682.543mil) from Top Layer to Bottom Layer And Via (6119.543mil,4696.544mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (5.466mil < 10mil) Between Via (6431.457mil,4704.457mil) from Top Layer to Bottom Layer And Via (6431.558mil,4687.18mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (8.189mil < 10mil) Between Via (6515mil,4725mil) from Top Layer to Bottom Layer And Via (6535mil,4725mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (8.189mil < 10mil) Between Via (6535mil,4725mil) from Top Layer to Bottom Layer And Via (6535mil,4745mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (2.189mil < 10mil) Between Via (6541.558mil,4347.18mil) from Top Layer to Bottom Layer And Via (6541.558mil,4361.18mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (8.189mil < 10mil) Between Via (7660mil,5390mil) from Top Layer to Bottom Layer And Via (7660mil,5410mil) from Top Layer to Bottom Layer 
+   Violation between Hole To Hole Clearance Constraint: (3.195mil < 10mil) Between Via (7836.134mil,4950.457mil) from Top Layer to Bottom Layer And Via (7836.543mil,4935.456mil) from Top Layer to Bottom Layer 
+Rule Violations :9
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (InNet('NetC7_1'))
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 9
+Waived Violations : 0
+Time Elapsed        : 00:00:01

@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=GPIO18/USB_D- Pin=USB1-A6
+Removed Pin From Net: NetName=GPIO19/UBS_D+ Pin=USB1-A7
+Add Pin To Net: Unknown Pin: Pin J1-S1
+Add Pin To Net: Unknown Pin: Pin J1-S2
+Added Pin To Net: NetName=GPIO19/UBS_D+ Pin=USB1-A6
+Added Pin To Net: NetName=GPIO18/USB_D- Pin=USB1-A7

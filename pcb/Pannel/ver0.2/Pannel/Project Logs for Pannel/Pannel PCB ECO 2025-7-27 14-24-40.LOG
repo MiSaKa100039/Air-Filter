@@ -1,0 +1,12 @@
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J1-4
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-A1B12
+Added Pin To Net: NetName=GPIO18/USB_D- Pin=USB1-A6
+Added Pin To Net: NetName=GPIO19/UBS_D+ Pin=USB1-A7
+Added Pin To Net: NetName=GND Pin=USB1-A12B1
+Added Pin To Net: NetName=GPIO19/UBS_D+ Pin=USB1-B6
+Added Pin To Net: NetName=GPIO18/USB_D- Pin=USB1-B7

@@ -1,0 +1,48 @@
+Change Footprint: Cannot match pads with new footprint in component :H1 Footprint:M2 Hole
+Change Footprint: Cannot match pads with new footprint in component :H2 Footprint:M2 Hole
+Change Footprint: Cannot match pads with new footprint in component :H3 Footprint:M2 Hole
+Change Footprint: Cannot match pads with new footprint in component :H4 Footprint:M2 Hole
+Added Component: Designator=J1(XT30PB-F)
+Added Component: Designator=USB1(Typec 16p H13.7)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Connector Type"; Value = "Type-C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Material"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Plating"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating - Power (Max)"; Value = "5A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20230324/BE1B6D8AF4D0D7F74AE4407919FE4C10.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "MC-110LD-L137"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Gender"; Value = "Ä¸"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "À©Õ¹¿â"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "Type-C Ä¸ Ö±²å"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "HANBO(ºº²©)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "MC-110LD-L137"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Style"; Value = "Ö±²å"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Contacts"; Value = "16P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Ports"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature Range"; Value = "-40¡æ~+85¡æ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Soldering Temperature(Max)"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Standard"; Value = "USB 3.1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "²å¼þ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C2962416"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "MC-110LD-L137"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC24V Pin=J1-1
+Added Pin To Net: NetName=GND Pin=J1-2
+Add Pin To Net: Unknown Pin: Pin J1-S1
+Add Pin To Net: Unknown Pin: Pin J1-S2
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-13
+Added Pin To Net: NetName=GND Pin=USB1-A1B12
+Added Pin To Net: NetName=GPIO18/USB_D- Pin=USB1-A6
+Added Pin To Net: NetName=GPIO19/UBS_D+ Pin=USB1-A7
+Added Pin To Net: NetName=GND Pin=USB1-A12B1
+Added Pin To Net: NetName=GPIO19/UBS_D+ Pin=USB1-B6
+Added Pin To Net: NetName=GPIO18/USB_D- Pin=USB1-B7
+Added Member To Class: ClassName=Pannel Member=Component J1 XT30
+Added Member To Class: ClassName=Pannel Member=Component USB1 MC-110LD-L137

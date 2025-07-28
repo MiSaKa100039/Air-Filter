@@ -1,0 +1,20 @@
+Change Component Comment : Designator=R1 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R2 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R3 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R4 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R5 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=C1 Old Comment=100nF 6.3V New Comment=Capacitor
+Change Component Description : Designator=C1 Old Description=0602 New Description=ÎÞ¼«ÐÔÌùÆ¬µçÈÝ
+Change Component Description : Designator=R1 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R2 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R3 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R4 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R5 Old Description=0603 New Description=ÌùÆ¬µç×è
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Add Pin To Net: Unknown Pin: Pin J1-S1
+Add Pin To Net: Unknown Pin: Pin J1-S2
+Added Member To Class: ClassName=Pannel Member=Component J1 XT30
+Added Member To Class: ClassName=Pannel Member=Component USB1 MC-110LD-L137

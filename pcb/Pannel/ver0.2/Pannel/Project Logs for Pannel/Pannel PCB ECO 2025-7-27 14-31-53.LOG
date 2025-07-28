@@ -1,0 +1,25 @@
+Change Footprint: Footprint Not Found C 0201_L
+Change Footprint: Footprint Not Found FPC1.25A-LI-8P
+Change Footprint: Footprint Not Found FPC1.25A-LI-14P
+Change Footprint: Cannot match pads with new footprint in component :H1 Footprint:M2 Hole
+Change Footprint: Cannot match pads with new footprint in component :H2 Footprint:M2 Hole
+Change Footprint: Cannot match pads with new footprint in component :H3 Footprint:M2 Hole
+Change Footprint: Cannot match pads with new footprint in component :H4 Footprint:M2 Hole
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J1-S1
+Add Pin To Net: Unknown Pin: Pin J1-S2
+Add Pin To Net: Unknown Pin: Pin USB1-13
+Add Pin To Net: Unknown Pin: Pin USB1-A1B12
+Add Pin To Net: Unknown Pin: Pin USB1-A6
+Add Pin To Net: Unknown Pin: Pin USB1-A7
+Add Pin To Net: Unknown Pin: Pin USB1-A12B1
+Add Pin To Net: Unknown Pin: Pin USB1-B6
+Add Pin To Net: Unknown Pin: Pin USB1-B7
+Add Class Member: Failed to add class member : Component J1 XT30
+Add Class Member: Failed to add class member : Component USB1 MC-110LD-L137

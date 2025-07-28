@@ -1,0 +1,54 @@
+Change Footprint: Footprint Not Found C 0201_L
+Change Footprint: Footprint Not Found FPC1.25A-LI-8P
+Change Footprint: Footprint Not Found FPC1.25A-LI-14P
+Change Component Footprint: Designator=H1 Old Footprint=M2 Hole New Footprint=M3 140X350
+Change Component Footprint: Designator=H2 Old Footprint=M2 Hole New Footprint=M3 140X350
+Change Component Footprint: Designator=H3 Old Footprint=M2 Hole New Footprint=M3 140X350
+Change Component Footprint: Designator=H4 Old Footprint=M2 Hole New Footprint=M3 140X350
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Footprint: Footprint Not Found R 0201_L
+Change Component Comment : Designator=R1 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R2 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R3 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R4 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=R5 Old Comment=10K 5% New Comment=1K 1%
+Change Component Comment : Designator=C1 Old Comment=100nF 6.3V New Comment=Capacitor
+Change Component Description : Designator=C1 Old Description=0602 New Description=ÎÞ¼«ÐÔÌùÆ¬µçÈÝ
+Change Component Description : Designator=R1 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R2 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R3 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R4 Old Description=0603 New Description=ÌùÆ¬µç×è
+Change Component Description : Designator=R5 Old Description=0603 New Description=ÌùÆ¬µç×è
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Add Pin To Net: Unknown Pin: Pin J1-S1
+Add Pin To Net: Unknown Pin: Pin J1-S2
